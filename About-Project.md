@@ -1,1 +1,2 @@
-Software
+This project provides a new application to help improve English pronunciation. The application named "Pronunciation-101" or "P-101".
+"P-101" allows users to create a profile and choose their English levels as well as their favorite criteria. P-101 will then start its training process by display a word/phrase that is equivalent to user's level and interests. User will then pronounce that word/phrase and P-101 will record it, then evaluate if it matches standard pronunciation. P-101 will then grade the user and give feed backs.
